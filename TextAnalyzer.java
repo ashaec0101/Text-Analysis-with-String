@@ -20,16 +20,17 @@ public class TextAnalyzer {
     }
 
     public static boolean isPalindrome(String token) {
+        String trimmedLow = token.trim().toLowerCase();
         String reversed= "";
-        for (int i = token.length()-1; i>=0;i--){
-            reversed += token.charAt(i);
+        for (int i = trimmedLow.length()-1; i>=0;i--){
+            reversed += trimmedLow.charAt(i);
         }
-        boolean isPal = reversed.equals(token);
+        boolean isPal = reversed.equals(trimmedLow);
         return isPal;
     }
 
     public static int countOccurrences(String haystack, String needle) {
-        throw new UnsupportedOperationException("TODO");
+        
     }
 
     public static void main(String[] args) throws IOException {
