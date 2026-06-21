@@ -12,7 +12,7 @@ public class TextAnalyzer {
 
     public static int wordCount(String text) {
         int count = 0;
-        for (String word : text.split(" ")){
+        for (String word : text.split("\\s+")){
             count++;
             
         }
@@ -20,7 +20,12 @@ public class TextAnalyzer {
     }
 
     public static boolean isPalindrome(String token) {
-        throw new UnsupportedOperationException("TODO");
+        String reversed= "";
+        for (int i = token.length()-1; i>=0;i--){
+            reversed += token.charAt(i);
+        }
+        boolean isPal = reversed.equals(token);
+        return isPal;
     }
 
     public static int countOccurrences(String haystack, String needle) {
