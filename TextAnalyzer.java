@@ -30,7 +30,13 @@ public class TextAnalyzer {
     }
 
     public static int countOccurrences(String haystack, String needle) {
-        
+        int count = 0;
+        int index = 0;
+        while ((index = haystack.indexOf(needle, index)) != -1) {
+            count++;
+            index += needle.length();
+        }
+        return count;
     }
 
     public static void main(String[] args) throws IOException {
